@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profesyonel SEO ve Web Tasarım hizmetleri. Modern, hızlı ve arama motoru dostu web siteleri ile işinizi dijitale taşıyoruz.">
+    <meta name="keywords" content="SEO, web tasarım, dijital pazarlama, web geliştirme, arama motoru optimizasyonu">
+    <title>DigiCraft | Profesyonel SEO & Web Tasarım Hizmetleri</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">DigiCraft</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#hizmetler" class="nav-link">Hizmetler</a></li>
+                <li><a href="#paketler" class="nav-link">Paketler</a></li>
+                <li><a href="#neden-biz" class="nav-link">Neden Biz</a></li>
+                <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Tema Değiştir">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Menü">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-bg-effects">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Dijital Dünyada Öncü
+                </div>
+                <h1 class="hero-title">
+                    Web Tasarım &amp; <span class="gradient-text">SEO Hizmetleri</span>
+                    <br>ile İşinizi Büyütün
+                </h1>
+                <p class="hero-description">
+                    Modern, hızlı ve arama motoru dostu web siteleri tasarlayarak markanızı dijital dünyada öne çıkarıyoruz. SEO stratejileri ile organik trafiğinizi katlayın.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#iletisim" class="btn btn-primary">
+                        <span>Ücretsiz Teklif Al</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#hizmetler" class="btn btn-secondary">
+                        Hizmetlerimizi Keşfedin
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="250">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Tamamlanan Proje</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Müşteri Memnuniyeti</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Yıllık Deneyim</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="images/hero-illustration.jpg" alt="Web Tasarım ve SEO Hizmetleri" class="hero-image">
+                    <div class="hero-image-glow"></div>
+                </div>
+                <div class="floating-card card-1">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                    <span>Hızlı Performans</span>
+                </div>
+                <div class="floating-card card-2">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 20V10M18 20V4M6 20v-4"/>
+                    </svg>
+                    <span>SEO Optimizasyonu</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Section -->
+    <section class="section hakkimizda" id="hakkimizda">
+        <div class="container">
+            <div class="section-grid">
+                <div class="section-visual">
+                    <div class="image-grid">
+                        <div class="image-card main-image-card">
+                            <img src="images/pixel-art.png" alt="Piksel Art Web Tasarım">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="image-card stat-card">
+                            <div class="stat-card-content">
+                                <span class="big-number">250+</span>
+                                <span class="stat-card-text">Başarılı Proje</span>
+                            </div>
+                        </div>
+                        <div class="image-card stat-card-2">
+                            <div class="stat-card-content">
+                                <span class="big-number">15+</span>
+                                <span class="stat-card-text">Yıllık Deneyim</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-content">
+                    <div class="section-label">Hakkımızda</div>
+                    <h2 class="section-title">Dijital Dünyada <span class="gradient-text">Güvenilir İş Ortağınız</span></h2>
+                    <p class="section-description">
+                        DigiCraft olarak, 15 yılı aşkın deneyimimizle işletmelerin dijital dönüşümüne liderlik ediyoruz. Web tasarımı, SEO optimizasyonu ve dijital pazarlama alanlarında uzman ekibimizle, markanızı internette en iyi şekilde temsil etmek için çalışıyoruz.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Şeffaf Süreç Yönetimi</h4>
+                                <p>Her aşamada sizi bilgilendiriyor, projenin ilerleyişini takip etmenizi sağlıyoruz.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Modern Teknolojiler</h4>
+                                <p>En güncel teknolojileri kullanarak hızlı ve güvenli web siteleri geliştiriyoruz.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Sonuç Odaklı Çalışma</h4>
+                                <p>Her projede somut sonuçlar elde etmeyi hedefliyor, ROI'nizi maksimize ediyoruz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetler Section -->
+    <section class="section hizmetler" id="hizmetler">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Hizmetlerimiz</div>
+                <h2 class="section-title">Dijital <span class="gradient-text">Çözümlerimiz</span></h2>
+                <p class="section-subtitle">İşletmenizin ihtiyaçlarına özel, kapsamlı dijital hizmetler sunuyoruz.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Web Tasarım</h3>
+                    <p>Kullanıcı odaklı, modern ve responsive web siteleri tasarlıyoruz. Markanıza özel, estetik ve işlevsel tasarımlar oluşturuyoruz.</p>
+                    <ul class="service-features">
+                        <li>Responsive Tasarım</li>
+                        <li>UI/UX Tasarım</li>
+                        <li>Modern Arayüz</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                        </svg>
+                    </div>
+                    <h3>SEO Optimizasyonu</h3>
+                    <p>Arama motorlarında üst sıralarda yer almanız için kapsamlı SEO stratejileri uyguluyoruz. Organik trafiğinizi artırıyoruz.</p>
+                    <ul class="service-features">
+                        <li>Teknik SEO</li>
+                        <li>İçerik Optimizasyonu</li>
+                        <li>Link Building</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Web Geliştirme</h3>
+                    <p>Özel yazılım çözümleri ve e-ticaret siteleri geliştiriyoruz. İşletmenizin dijital altyapısını güçlendiriyoruz.</p>
+                    <ul class="service-features">
+                        <li>E-Ticaret Çözümleri</li>
+                        <li>WordPress Geliştirme</li>
+                        <li>Özel Yazılım</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Grafik Tasarım</h3>
+                    <p>Marka kimliğinizi güçlendiren logo, sosyal medya ve baskı tasarımları hazırlıyoruz. Görsel kimliğinizi oluşturuyoruz.</p>
+                    <ul class="service-features">
+                        <li>Logo Tasarımı</li>
+                        <li>Sosyal Medya</li>
+                        <li>Kurumsal Kimlik</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 20V10"/>
+                            <path d="M18 20V4"/>
+                            <path d="M6 20v-4"/>
+                        </svg>
+                    </div>
+                    <h3>Dijital Pazarlama</h3>
+                    <p>Hedef kitlenize ulaşmanız için kapsamlı dijital pazarlama stratejileri oluşturuyoruz ve uyguluyoruz.</p>
+                    <ul class="service-features">
+                        <li>Google Reklamları</li>
+                        <li>Sosyal Medya Yönetimi</li>
+                        <li>E-posta Pazarlama</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Güvenlik & Bakım</h3>
+                    <p>Web sitenizin güvenliğini sağlıyor, düzenli bakım ve güncelleme hizmetleri sunuyoruz.</p>
+                    <ul class="service-features">
+                        <li>SSL Sertifikası</li>
+                        <li>Güvenlik Taraması</li>
+                        <li>Düzenli Yedekleme</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paketler Section -->
+    <section class="section paketler" id="paketler">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Paketlerimiz</div>
+                <h2 class="section-title">Size Uygun <span class="gradient-text">Paketi Seçin</span></h2>
+                <p class="section-subtitle">Her bütçeye ve ihtiyaca uygun paket seçeneklerimizle yanınızdayız.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter Paket -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="pricing-description">Küçük işletmeler için temel web çözümü</div>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">₺</span>
+                        <span class="price">4.999</span>
+                        <span class="period">tek seferlik</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tek Sayfa Tasarım
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Responsive Tasarım
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Temel SEO Ayarları
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            İletişim Formu
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            1 Ay Destek
+                        </li>
+                        <li class="excluded">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            E-Ticaret
+                        </li>
+                        <li class="excluded">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            İleri SEO
+                        </li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-outline">Teklif Al</a>
+                </div>
+
+                <!-- Professional Paket (Önerilen) -->
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">En Popüler</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <div class="pricing-description">Büyüyen işletmeler için kapsamlı çözüm</div>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">₺</span>
+                        <span class="price">14.999</span>
+                        <span class="period">tek seferlik</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            5-7 Sayfa Tasarım
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Responsive Tasarım
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            İleri Düzey SEO
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            CMS Entegrasyonu
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Google Analytics
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            3 Ay Destek
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            SSL Sertifikası
+                        </li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-primary">Teklif Al</a>
+                </div>
+
+                <!-- Enterprise Paket -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="pricing-description">Kurumsal firmalar için premium çözüm</div>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">₺</span>
+                        <span class="price">34.999</span>
+                        <span class="period">tek seferlik</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Sınırsız Sayfa
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Özel Tasarım
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tam Kapsamlı SEO
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            E-Ticaret Çözümü
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Çoklu Dil Desteği
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            12 Ay Destek
+                        </li>
+                        <li class="included">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Özel Yazılım
+                        </li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-outline">Teklif Al</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neden Biz Section -->
+    <section class="section neden-biz" id="neden-biz">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Neden Biz?</div>
+                <h2 class="section-title">Bizi <span class="gradient-text">Tercih Etmeniz</span> İçin Nedenler</h2>
+                <p class="section-subtitle">Kaliteli hizmet, şeffaf süreç ve müşteri odaklı yaklaşımımızla fark yaratıyoruz.</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">01</div>
+                    <h3>Deneyimli Ekip</h3>
+                    <p>Her biri alanında uzman, 15+ yıllık deneyime sahip profesyonel kadromuzla projelerinizi güvenle teslim ediyoruz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">02</div>
+                    <h3>Şeffaf Fiyatlandırma</h3>
+                    <p>Gizli masraf yok. Başlangıçta anlaştığımız fiyat ile projeyi teslim ediyoruz. Bütçenizi önceden bilirsiniz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">03</div>
+                    <h3>Hızlı Teslimat</h3>
+                    <p>Projelerinizi belirlenen süre içinde, kalitenden ödün vermeden zamanında teslim ediyoruz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">04</div>
+                    <h3>Son Teknoloji</h3>
+                    <p>En güncel teknolojileri ve framework'leri kullanarak geleceğe hazır web siteleri oluşturuyoruz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">05</div>
+                    <h3>SEO Odaklı</h3>
+                    <p>Her projemizde SEO en iyi pratiklerini uygulayarak arama motorlarında üst sıralarda yer almanızı sağlıyoruz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon-wrapper">
+                        <div class="reason-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="reason-icon-glow"></div>
+                    </div>
+                    <div class="reason-number">06</div>
+                    <h3>7/24 Destek</h3>
+                    <p>Proje tesliminden sonra da yanınızdayız. Teknik destek ve bakım hizmetlerimizle her zaman ulaşabilirsiniz.</p>
+                    <div class="reason-hover-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Section -->
+    <section class="section iletisim" id="iletisim">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">İletişim</div>
+                <h2 class="section-title">Bizimle <span class="gradient-text">İletişime Geçin</span></h2>
+                <p class="section-subtitle">Projenizi tartışalım. Ücretsiz danışmanlık için hemen bize ulaşın.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+90 (555) 123 45 67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>E-posta</h4>
+                            <p>info@digicraft.com.tr</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Adres</h4>
+                            <p>İstanbul, Türkiye</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Çalışma Saatleri</h4>
+                            <p>Pazartesi - Cuma: 09:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Adınız Soyadınız</label>
+                            <input type="text" id="name" name="name" placeholder="Adınızı girin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" placeholder="E-posta adresinizi girin" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon Numaranız</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Telefon numaranızı girin">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Konu</label>
+                        <select id="subject" name="subject">
+                            <option value="" disabled selected>Konu seçin</option>
+                            <option value="web-tasarim">Web Tasarım</option>
+                            <option value="seo">SEO Optimizasyonu</option>
+                            <option value="e-ticaret">E-Ticaret Çözümleri</option>
+                            <option value="dijital-pazarlama">Dijital Pazarlama</option>
+                            <option value="genel">Genel Bilgi</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Projeniz hakkında bilgi verin..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Mesaj Gönder</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"/>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">&lt;/&gt;</span>
+                        <span class="logo-text">DigiCraft</span>
+                    </a>
+                    <p>Profesyonel web tasarım ve SEO hizmetleri ile işletmenizin dijital dönüşümüne katkı sağlıyoruz.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#anasayfa">Ana Sayfa</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="#hizmetler">Hizmetler</a></li>
+                        <li><a href="#paketler">Paketler</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hizmetler</h4>
+                    <ul>
+                        <li><a href="#hizmetler">Web Tasarım</a></li>
+                        <li><a href="#hizmetler">SEO Optimizasyonu</a></li>
+                        <li><a href="#hizmetler">E-Ticaret</a></li>
+                        <li><a href="#hizmetler">Grafik Tasarım</a></li>
+                        <li><a href="#hizmetler">Dijital Pazarlama</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destek</h4>
+                    <ul>
+                        <li><a href="#">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="#">Gizlilik Politikası</a></li>
+                        <li><a href="#">Kullanım Şartları</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DigiCraft. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
