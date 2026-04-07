@@ -600,19 +600,24 @@ ul {
 
 .hero-image {
     width: 100%;
+    height: auto;
     border-radius: var(--radius-xl);
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
     position: relative;
     z-index: 1;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    filter: drop-shadow(0 20px 40px rgba(99, 102, 241, 0.15));
 }
 
 .hero-image-glow {
     position: absolute;
-    inset: -20px;
+    inset: -30px;
     background: var(--gradient-primary);
-    opacity: 0.15;
+    opacity: 0.1;
     border-radius: var(--radius-xl);
-    filter: blur(40px);
+    filter: blur(60px);
     z-index: 0;
 }
 
